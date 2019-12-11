@@ -3,7 +3,7 @@
 ## Group members : 
 - Lien Que BUI
 - Oreste GAFILIGI
-- Luan HOA
+- Minh Luan HOA
 - Nour MEDJEDEL
 
 ## Links of data used in this project : 
