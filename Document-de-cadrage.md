@@ -1,18 +1,47 @@
-## Quel est le problème abordé / à quel besoin répondez vous ?
-Expliquer en un paragraphe le problème que vous abordez, et le besoin auquel vous souhaitez répondre.
+# **Objectif** :
+_L’objectif de notre projet est d’observer et analyser la consommation domestique de l'énergie en France. Les résultats nous permettront de trouver quelques solutions afin de réduire l’empreinte carbone._
 
-## À qui s’adresse la visualisation, quelles tâches seront effectuées au travers de votre projet ?
-Clarifier le public principal de votre projet. Lister 3 tâches que votre projet permettra d’effectuer. Par ex. : “identifier l'application qui consomme le plus de données sur mon smartphone”. Expliquer pourquoi ces tâches vous semblent les plus importantes.
+# **Public ciblé et tâches à effectuer**
 
-## Sources de données choisies
-Lister les sources de données identifiées, pour chacune identifier leur intérêt principal et leurs limites potentielles. Clarifier si vous souhaitez en fusionner plusieurs ou pensez privilégier une en particulier. En cas de surprise/problème ## ## imprévu lié aux données, quel est votre plan de secours ?
-Travaux important liés au projet
-## Lister 3 projets liés 
-par exemple : des projets avec des jeux de données similaires, des projets proposant des techniques de visualisation que vous trouvez intéressantes, des articles scientifiques présentant une technique ou une description du problème qui vous sera utile... Pour chaque travail, expliquer en quoi il vous semble intéressant par rapport à votre projet, et en quoi il pourrait être amélioré.
+Le public principal de notre projet correspond à toute personne majeure ayant un foyer.
+Le projet va permettre de :
+* Avoir conscience de l'impact de gestes quotidiennes sur notre environnement. Cette étape est essentielle pour inspirer les gens à prendre des petites initiatives écologiques en changeant leurs habitudes.
+* Représenter l’amélioration des conditions de vie des ménages se traduit par un accroissement de leurs besoins en électricité
+* Comparer la consommation énergétique moyenne sur l'année des différents appareils, identifier les ressources qui consomment le plus d'énergie afin de proposer quelques alternatives.
+* Déterminer une consommation plus importante dans l'année (par exemple: la période de chauffe,...)
+Sources de données choisies
 
-## Organisation
-Quels moyens de communications avez vous mis en place (email, tracking github, slack...) ?
-Quelles sessions de travail avez vous prévu hors du cours d’ici au 9 janvier ?
-Quels rôles avez vous identifiés au sein du groupe (design, développement D3, pré-traitement des données, suivi, etc.) ? Ces rôles ne sont pas exclusifs, et il est attendu que tout le monde contribue à la conception et au code des visualisations. Nous utilisons les fonctions de suivi de projet de github pour évaluer en partie la contribution de chacun au projet.
+# **Lien de données**
 
-## Scan des esquisses finales
+1/ Consommation d'électricité des ménages (au lave-linge, au réfrigérateur et au téléviseur, s’étoffe avec la démocratisation des ordinateurs, l’apparition des téléphones portables et l’essor des consoles et jeux vidéo,...). Le jeu de données contient plus de 2 millions mesures d’une maison à Sceaux  entre Dec 2006 et Nov 2010.  
+_https://archive.ics.uci.edu/ml/datasets/Individual+household+electric+power+consumption_
+
+2/ La consommation domestique annuelle d'appareils électriques. Ce lien inclut 6 tables correspondant à 6 pièces d’un foyer : la cuisine, le séjour, la buanderie, l’office, la chambre et la salle de bain. Chaque table représente les informations de la consommations des appareils électriques durant une années (l’énergie consommé, le  temps d’utilisation, le prix, etc.). 
+_https://www.energuide.be/en/questions-answers/how-much-energy-do-my-household-appliances-use/71/_
+
+# **Projets liés**
+
+### Projet avec des jeux de données similaires
+_https://ec.europa.eu/eurostat/statistics-explained/index.php/Energy_consumption_in_households_
+
+Ce projet nous donne les visualisations de l’utilisation de produits consommant l’énergie dans les foyers par objectif. Donc, on peut l’améliorer en mettant un filtrage sur nos données par location, par périodes,... pour avoir une vue globale sur différents contextes possibles. 
+
+### Projet proposant des techniques de visualisation que nous trouvons intéressantes: “Life Habits Changer : Calculateur d'émission de CO2”
+_https://lifehabitschanger.github.io/_
+
+Construit un mode de calcul qui prend en compte les comportements quotidiens qui génèrent l'émission de CO2 au niveau des individus. Cette visualisation nous permet de simuler différents scénarios qui peuvent nous guider vers des changements d'habitudes afin de réduire les émissions de CO2 ce qui désigne un des objectifs de notre projet.
+
+### [_article scientifique_] Consommation énergétique : calcul et optimisation
+_https://www.fournisseur-energie.com/aides-fiches-techniques/consommation-energetique/_
+
+Il nous offre les critères du calcul et optimisation de la consommation énergétique au sein d’un foyer.
+# **Organisation**
+
+En ce qui concerne le moyen de communication, nous avons créé un groupe sur Discord pour faciliter l'échange. Github néanmoins est essentiel pour le code tracking. 
+Les emplois de temps étant différents entre IA & DS, nous avons prévu quelques sessions de travail à distance, notamment pendant les weekends.
+Les rôles pour chaque membre de notre groupe seront les suivants : 
+* **Lien** : Data + D3
+* **Luan** : Data + D3
+* **Nour**: D3 + design + chef de projet
+* **Oreste** : D3 + design
+
